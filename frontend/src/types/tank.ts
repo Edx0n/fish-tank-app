@@ -1,0 +1,1 @@
+export interface WaterTest { id: string; date: string; ph: number; ammonia: number; nitrate: number; } export interface Tank { id: string; name: string; volume: number; inhabitants: string[]; tests: WaterTest[]; } 
